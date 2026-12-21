@@ -1,0 +1,75 @@
+import type { Campaign, NewsItem } from '@/lib/data'
+
+export const campaigns: Campaign[] = [
+  {
+    id: 'rivalry-night',
+    title: 'Rivalry Night: NovaStrike vs Pulsar',
+    host: 'NovaStrike',
+    game: 'Starfall Arena',
+    description: 'First-to-10 exhibition settling a year-long rivalry. Loser streams in the winner’s team colors for a week.',
+    raised: 3420,
+    goal: 5000,
+    backers: 218,
+    daysLeft: 6,
+    stakes: 'Bragging rights + loser’s banner',
+  },
+  {
+    id: 'underdog-cup',
+    title: 'Underdog Cup — Silver & Below',
+    host: 'Dream Galaxy Community',
+    game: 'Vector Duel',
+    description: 'A 32-player bracket for climbing players. Every dollar goes straight to the prize pool and production.',
+    raised: 1890,
+    goal: 2000,
+    backers: 164,
+    daysLeft: 2,
+    stakes: 'Custom “Rising Star” profile flair',
+  },
+  {
+    id: 'region-wars',
+    title: 'Region Wars: East vs West',
+    host: 'Halo_9',
+    game: 'Starfall Arena',
+    description: '5v5 crew battle between NA East and NA West captains. Winning region claims the Galaxy Belt for a season.',
+    raised: 980,
+    goal: 4000,
+    backers: 71,
+    daysLeft: 14,
+    stakes: 'The Galaxy Belt + region banner',
+  },
+]
+
+export const news: NewsItem[] = [
+  {
+    id: 'season-4',
+    title: 'Season 4 is live: new Nebula and Supernova tiers',
+    summary: 'Ranked splits now include two new top tiers, reworked placement matches, and soft resets for returning players.',
+    category: 'Platform',
+    date: 'Nov 18, 2026',
+    readTime: '4 min',
+  },
+  {
+    id: 'patch-4-2',
+    title: 'Starfall Arena patch 4.2 balance notes',
+    summary: 'Dash cooldowns reduced, shield regen tuned down, and three maps rotated into the competitive pool.',
+    category: 'Patch',
+    date: 'Nov 16, 2026',
+    readTime: '6 min',
+  },
+  {
+    id: 'galaxy-cup',
+    title: 'Galaxy Cup Season 4 bracket revealed',
+    summary: 'Eight qualifiers, one belt. Catch every Bo3 live this week with co-streaming enabled for all players.',
+    category: 'Event',
+    date: 'Nov 14, 2026',
+    readTime: '3 min',
+  },
+  {
+    id: 'crowdfund-launch',
+    title: 'Crowdfunded bragging-rights events are here',
+    summary: 'Pitch a rivalry, rally backers, and we handle the bracket, broadcast, and payouts once the goal is hit.',
+    category: 'Community',
+    date: 'Nov 10, 2026',
+    readTime: '5 min',
+  },
+]
